@@ -1,0 +1,69 @@
+{
+  "description": "",
+  "icon": "",
+  "logo": "",
+  "name": "hai-rex",
+  "title": "Hai Rex",
+  "widgets": [
+    {
+      "author": "Hai",
+      "description": "",
+      "icon": "",
+      "id": "hai.config",
+      "requiredVersion": "0.0.1",
+      "title": "通用配置",
+      "url": "https://hai-cat.pages.dev/hai-rex/config.js",
+      "version": "1.0.5"
+    },
+    {
+      "author": "Hai",
+      "description": "",
+      "icon": "",
+      "id": "hai.muou",
+      "requiredVersion": "0.0.1",
+      "title": "木偶4K",
+      "url": "https://hai-cat.pages.dev/hai-rex/muou.js",
+      "version": "1.0.5"
+    },
+    {
+      "author": "Hai",
+      "description": "",
+      "icon": "",
+      "id": "hai.wanou",
+      "requiredVersion": "0.0.1",
+      "title": "玩偶4K",
+      "url": "https://hai-cat.pages.dev/hai-rex/wanou.js",
+      "version": "1.0.5"
+    },
+    {
+      "author": "Hai",
+      "description": "",
+      "icon": "",
+      "id": "hai.ouge",
+      "requiredVersion": "0.0.1",
+      "title": "欧歌4K",
+      "url": "https://hai-cat.pages.dev/hai-rex/ouge.js",
+      "version": "1.0.5"
+    },
+    {
+      "author": "Hai",
+      "description": "",
+      "icon": "",
+      "id": "hai.huajuan",
+      "requiredVersion": "0.0.1",
+      "title": "花卷4K",
+      "url": "https://hai-cat.pages.dev/hai-rex/huajuan.js",
+      "version": "1.0.5"
+    },
+    {
+      "author": "Hai",
+      "description": "",
+      "icon": "",
+      "id": "hai.duoduo",
+      "requiredVersion": "0.0.1",
+      "title": "多多4K",
+      "url": "https://hai-cat.pages.dev/hai-rex/duoduo.js",
+      "version": "1.0.5"
+    }
+  ]
+}
