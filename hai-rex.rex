@@ -2,8 +2,8 @@
   "description": "",
   "icon": "",
   "logo": "",
-  "name": "hai-rex",
-  "title": "Hai Rex",
+  "name": "hai-collection",
+  "title": "海猫合集",
   "widgets": [
     {
       "author": "Hai",
